@@ -517,3 +517,6 @@ starting_at_board_api(202604, `
 attribute wrapfd_hal_domain;
 expandattribute wrapfd_hal_domain false;
 ') # starting_at_board_api(202604)
+
+# All types used for sdcard_posix context= mounts.
+attribute sdcard_posix_contextmount_type;
